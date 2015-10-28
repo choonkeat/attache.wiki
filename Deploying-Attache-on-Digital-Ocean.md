@@ -23,7 +23,7 @@ apt-get update && apt-get install varnish
 ```
 
 ## Step 5
-Reconfigure varnish to listen at port 80 instead of the default 6801
+Reconfigure varnish to listen at port `80` instead of the default `6081`
 ```
 cat /etc/default/varnish | sed 's/6081/80/g' > /etc/default/varnish.port80
 mv /etc/default/varnish{.port80,}
@@ -36,7 +36,7 @@ service varnish restart
 ```
 
 ## Step 7
-Your server is now accepting web requests and will work with an `attache` server running at port `8080`. Except, your `attache` server isn't running yet. So let's do that
+Your server is now accepting web requests via varnish which will work with an `attache` server running at port `8080`. Except, your `attache` server isn't running yet. So let's do that!
 
 ```
 docker run -it -p 8080:5000 -d --name attache attache/attache
