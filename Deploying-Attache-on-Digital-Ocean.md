@@ -74,14 +74,18 @@ docker run -it -e VHOST="$VHOST" -p 8080:5000 -d --name attache attache/attache
 
 ## Test drive it
 
-Checkout the [demo app](https://github.com/choonkeat/attache-railsapp), configure it to use your Digital Ocean server
+Checkout the [demo app](https://github.com/choonkeat/attache-railsapp)
 
 ```
 git clone https://github.com/choonkeat/attache-railsapp.git
 cd attache-railsapp
 bundle
 rake db:create db:schema:load
+```
+
+Point the `ATTACHE_URL` to your Digital Ocean server and run it
+```
 ATTACHE_URL=http://X.X.X.X rails s
 ```
 
-Open [http://localhost:3000/](http://localhost:3000/) and test it!
+Open [http://localhost:3000/](http://localhost:3000/) and see it in action!
