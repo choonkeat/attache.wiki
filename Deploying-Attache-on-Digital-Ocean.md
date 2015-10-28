@@ -1,10 +1,10 @@
 This should take you 5 minutes.
 
 ## Step 1
-Create a Digital Ocean account if you don't have it yet, and login.
+Create a Digital Ocean account if you don't have it yet, and [login](https://www.digitalocean.com/).
 
 ## Step 2
-Create a "Droplet"
+[Create a "Droplet"](https://cloud.digitalocean.com/droplets/new?image=docker)
 - under the `Select Image` section, choose the `Applications` tab and select `Docker`
 - feel free to customize any other settings on the page
 
@@ -84,4 +84,4 @@ rake db:create db:schema:load
 ATTACHE_URL=http://X.X.X.X rails s
 ```
 
-Open http://localhost:3000/users and test it!
+Open [http://localhost:3000/](http://localhost:3000/) and test it!
