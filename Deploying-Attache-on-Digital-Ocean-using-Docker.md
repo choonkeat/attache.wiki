@@ -69,7 +69,7 @@ docker rm attache
 
 Launch a new `attache` container with `VHOST` env passed in
 ```
-docker run -it -e VHOST="$VHOST" -p 8080:5000 -d --name attache attache/attache
+docker run -it -e VHOST -p 8080:5000 -d --name attache attache/attache
 ```
 
 ## Test drive it
