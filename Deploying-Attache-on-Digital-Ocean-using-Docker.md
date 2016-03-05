@@ -59,7 +59,7 @@ docker start attache
 
 #### AWS S3, Google Cloud Storage, ...
 
-If you wish to have user uploaded files backed up to a cloud storage, you'll need to [setup a `VHOST` environment variable](https://github.com/choonkeat/attache#cloud-storage-virtual-host)
+If you wish to have user uploaded files backed up to a cloud storage, you'll need to [setup a `VHOST` environment variable](https://github.com/choonkeat/attache#virtual-host-cloud-storage)
 
 Then stop and remove the old attache
 ```
