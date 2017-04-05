@@ -25,8 +25,7 @@ apt-get update && apt-get install varnish
 ## Step 5
 Reconfigure varnish to listen at port `80` instead of the default `6081`
 ```
-cat /etc/default/varnish | sed 's/6081/80/g' > /etc/default/varnish.port80
-mv /etc/default/varnish{.port80,}
+sed -i 's/6081/80/g' /etc/default/varnish
 ```
 
 ## Step 6
